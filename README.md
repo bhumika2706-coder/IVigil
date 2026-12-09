@@ -260,40 +260,30 @@ My goal is to turn IVigil from a concept into a fabricated and tested educationa
 | 19 | MULTICOMP PRO PVC Tape Red | Part | 2 | 129.00 | 258.00 | 1731070 | — | [Buy](https://www.google.com/search?q=1731070) |
 | 20 | 530pcs Colorful Heat Shrink Tubing Kit | Part | 1 | 449.00 | 449.00 | R267328 | — | [Buy](https://www.google.com/search?q=R267328) |
 | 21 | Desoldering Pump | Part | 1 | 79.00 | 79.00 | R232397 | — | [Buy](https://www.google.com/search?q=R232397) |
-| 22 | Freemans FDC150 Digital Vernier Caliper | Part | 1 | 2349.00 | 2349.00 | 1608703 | — | [Buy](https://www.google.com/search?q=1608703) |
-| 23 | DURATOOL Pocket Weighing Scale | Part | 1 | 909.00 | 909.00 | 1474695 | — | [Buy](https://www.google.com/search?q=1474695) |
-| 24 | Anti-Static ESD Tweezer Set | Part | 1 | 199.00 | 199.00 | 30655 | — | [Buy](https://www.google.com/search?q=30655) |
-| 25 | Taparia KM9V Allen Key Set | Part | 1 | 239.00 | 239.00 | R111188 | — | [Buy](https://www.google.com/search?q=R111188) |
-| 26 | 8mm Spiral Wrapping Band Black 10M | Part | 3 | 87.00 | 261.00 | 52846 | — | [Buy](https://www.google.com/search?q=52846) |
-| 27 | Multicolor Nylon Ties | Part | 1 | 46.00 | 46.00 | R232404 | — | [Buy](https://www.google.com/search?q=R232404) |
-| 28 | Brass Heat Set Insert Nuts M3-M4 Kit | Part | 1 | 1349.00 | 1349.00 | R267267 | — | [Buy](https://www.google.com/search?q=R267267) |
-| 29 | GoldenMorning 1.3 Inch I2C OLED Display | Part | 1 | 406.00 | 406.00 | 617729 | — | [Buy](https://www.google.com/search?q=617729) |
-| 30 | Waterproof Solder Seal Wire Connector Kit | Part | 1 | 429.00 | 429.00 | R267280 | — | [Buy](https://www.google.com/search?q=R267280) |
-| 31 | 6A DPST ON-OFF Rocker Switch | Part | 2 | 48.00 | 96.00 | 704509 | — | [Buy](https://www.google.com/search?q=704509) |
-| 32 | Female 2.1×5.5mm DC Power Jack | Part | 1 | 69.00 | 69.00 | 1121307 | — | [Buy](https://www.google.com/search?q=1121307) |
-| 33 | TP4056 Type-C Li-ion Charging Module | Part | 1 | 19.00 | 19.00 | 835842 | — | [Buy](https://www.google.com/search?q=835842) |
-| 34 | USB Type-A to Type-C Fast Charging Cable | Part | 1 | 109.00 | 109.00 | R264449 | — | [Buy](https://www.google.com/search?q=R264449) |
-| 35 | LM2596 Buck Converter with LED Voltmeter | Part | 2 | 129.00 | 258.00 | 11553 | — | [Buy](https://www.google.com/search?q=11553) |
-| 36 | Standard 5V 2A Type-C Power Supply | Part | 1 | 184.00 | 184.00 | 1741079 | — | [Buy](https://www.google.com/search?q=1741079) |
-| 37 | 840pcs Breadboard Jumper Wire Kit | Part | 1 | 449.00 | 449.00 | R257609 | — | [Buy](https://www.google.com/search?q=R257609) |
-| 38 | 400 Tie Points Mini Breadboard | Part | 1 | 39.00 | 39.00 | 498432 | — | [Buy](https://www.google.com/search?q=498432) |
-| 39 | Tactile Push Button Assorted Kit – 25pcs | Part | 1 | 159.00 | 159.00 | 781350 | — | [Buy](https://www.google.com/search?q=781350) |
-| 40 | Pro-Range Resistor Assortment Kit | Part | 1 | 131.00 | 131.00 | R189091 | — | [Buy](https://www.google.com/search?q=R189091) |
-| 41 | Pro-Range 100pcs F3mm LED Kit | Part | 1 | 118.00 | 118.00 | 1068275 | — | [Buy](https://www.google.com/search?q=1068275) |
-| 42 | PCB Mounted Active Buzzer Module | Part | 1 | 39.00 | 39.00 | 766327 | — | [Buy](https://www.google.com/search?q=766327) |
-| 43 | SIM900 GSM GPRS Module | Part | 1 | 1279.00 | 1279.00 | R264252 | — | [Buy](https://www.google.com/search?q=R264252) |
-| 44 | SOP SOP601 10kg Single Point Load Cell | Part | 1 | 2881.00 | 2881.00 | R258088 | — | [Buy](https://www.google.com/search?q=R258088) |
-| 45 | ESP32-S3 Devkit N16R8 | Part | 1 | 849.00 | 849.00 | R263505 | — | [Buy](https://www.google.com/search?q=R263505) |
-| 46 | HX711 Load Cell Amplifier | Part | 1 | 49.00 | 49.00 | 16925 | — | [Buy](https://www.google.com/search?q=16925) |
-| 47 | Rubycon 470µF 35V Electrolytic Capacitor | Part | 2 | 20.00 | 40.00 | R102016 | — | [Buy](https://www.google.com/search?q=R102016) |
-
-## Budget Summary
-
-| Description | Amount |
-|---|---:|
-| Total Estimated Project Cost | **₹23,039.00** |
-| Total Items | 47 |
-
-**Estimated project budget:** To be finalized using verified supplier quotations.
+| 22 | DURATOOL Pocket Weighing Scale | Part | 1 | 909.00 | 909.00 | 1474695 | — | [Buy](https://www.google.com/search?q=1474695) |
+| 23 | Anti-Static ESD Tweezer Set | Part | 1 | 199.00 | 199.00 | 30655 | — | [Buy](https://www.google.com/search?q=30655) |
+| 24 | Taparia KM9V Allen Key Set | Part | 1 | 239.00 | 239.00 | R111188 | — | [Buy](https://www.google.com/search?q=R111188) |
+| 25 | 8mm Spiral Wrapping Band Black 10M | Part | 3 | 87.00 | 261.00 | 52846 | — | [Buy](https://www.google.com/search?q=52846) |
+| 26 | Multicolor Nylon Ties | Part | 1 | 46.00 | 46.00 | R232404 | — | [Buy](https://www.google.com/search?q=R232404) |
+| 27 | Brass Heat Set Insert Nuts M3-M4 Kit | Part | 1 | 1349.00 | 1349.00 | R267267 | — | [Buy](https://www.google.com/search?q=R267267) |
+| 28 | GoldenMorning 1.3 Inch I2C OLED Display | Part | 1 | 406.00 | 406.00 | 617729 | — | [Buy](https://www.google.com/search?q=617729) |
+| 29 | Waterproof Solder Seal Wire Connector Kit | Part | 1 | 429.00 | 429.00 | R267280 | — | [Buy](https://www.google.com/search?q=R267280) |
+| 30 | 6A DPST ON-OFF Rocker Switch | Part | 2 | 48.00 | 96.00 | 704509 | — | [Buy](https://www.google.com/search?q=704509) |
+| 31 | Female 2.1×5.5mm DC Power Jack | Part | 1 | 69.00 | 69.00 | 1121307 | — | [Buy](https://www.google.com/search?q=1121307) |
+| 32 | TP4056 Type-C Li-ion Charging Module | Part | 1 | 19.00 | 19.00 | 835842 | — | [Buy](https://www.google.com/search?q=835842) |
+| 33 | USB Type-A to Type-C Fast Charging Cable | Part | 1 | 109.00 | 109.00 | R264449 | — | [Buy](https://www.google.com/search?q=R264449) |
+| 34 | LM2596 Buck Converter with LED Voltmeter | Part | 2 | 129.00 | 258.00 | 11553 | — | [Buy](https://www.google.com/search?q=11553) |
+| 35 | Standard 5V 2A Type-C Power Supply | Part | 1 | 184.00 | 184.00 | 1741079 | — | [Buy](https://www.google.com/search?q=1741079) |
+| 36 | 840pcs Breadboard Jumper Wire Kit | Part | 1 | 449.00 | 449.00 | R257609 | — | [Buy](https://www.google.com/search?q=R257609) |
+| 37 | 400 Tie Points Mini Breadboard | Part | 1 | 39.00 | 39.00 | 498432 | — | [Buy](https://www.google.com/search?q=498432) |
+| 38 | Tactile Push Button Assorted Kit – 25pcs | Part | 1 | 159.00 | 159.00 | 781350 | — | [Buy](https://www.google.com/search?q=781350) |
+| 39 | Pro-Range Resistor Assortment Kit | Part | 1 | 131.00 | 131.00 | R189091 | — | [Buy](https://www.google.com/search?q=R189091) |
+| 40 | Pro-Range 100pcs F3mm LED Kit | Part | 1 | 118.00 | 118.00 | 1068275 | — | [Buy](https://www.google.com/search?q=1068275) |
+| 41 | PCB Mounted Active Buzzer Module | Part | 1 | 39.00 | 39.00 | 766327 | — | [Buy](https://www.google.com/search?q=766327) |
+| 42 | SIM900 GSM GPRS Module | Part | 1 | 1279.00 | 1279.00 | R264252 | — | [Buy](https://www.google.com/search?q=R264252) |
+| 43 | SOP SOP601 10kg Single Point Load Cell | Part | 1 | 2881.00 | 2881.00 | R258088 | — | [Buy](https://www.google.com/search?q=R258088) |
+| 44 | ESP32-S3 Devkit N16R8 | Part | 1 | 849.00 | 849.00 | R263505 | — | [Buy](https://www.google.com/search?q=R263505) |
+| 45 | HX711 Load Cell Amplifier | Part | 1 | 49.00 | 49.00 | 16925 | — | [Buy](https://www.google.com/search?q=16925) |
+| 46 | Rubycon 470µF 35V Electrolytic Capacitor | Part | 2 | 20.00 | 40.00 | R102016 | — | [Buy](https://www.google.com/search?q=R102016) |
 
 **IVigil – Monitoring Every Drop, Before It Runs Out.**
