@@ -113,6 +113,10 @@ The proposed design will include:
 
 **CAD status:** Design not yet finalized. Component dimensions and mounting clearances will be updated after selecting the actual hardware.
 
+The Onshape link - https://cad.onshape.com/documents/655999c382c8aa37647020b1/w/e78492070fa5fdc57a28c84b/e/cbfeec0e873b488de4c7e3ed
+
+"I am not good at CAD so I have made a simple illustrations that I could make"
+
 ## 7. Firmware & Software
 
 The proposed firmware will be developed for the ESP32-S3.
